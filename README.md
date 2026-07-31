@@ -8,7 +8,7 @@ It includes:
 - Fresh deployment, deposit, and frontend unlock transaction evidence
 - Clean terminal-style proof screenshots generated from the actual command outputs
 - dApp screenshots showing the hash-lock address, deposited balance, frontend unlock tx hash, and final balance
-- Submission details and reflection notes in `writeup/`
+- Submission details and reflection in `writeup/`
 
 Repository: https://github.com/Fr3dy03/Build-on-CKB
 
@@ -39,7 +39,7 @@ Repository: https://github.com/Fr3dy03/Build-on-CKB
 |   |-- dapp/              # dApp screenshots
 |   |-- transactions/      # Extracted lock address metadata
 |   `-- artifacts/         # Deployment/build artifacts
-`-- writeup/               # Submission details and reflection notes
+`-- writeup/               # Submission details and reflection
 ```
 
 ## Direct Proof Links
@@ -68,7 +68,7 @@ Repository: https://github.com/Fr3dy03/Build-on-CKB
 - [Built hash-lock bytecode](https://github.com/Fr3dy03/Build-on-CKB/blob/main/evidence/artifacts/hash-lock.bc)
 - [Built hash-lock JS bundle](https://github.com/Fr3dy03/Build-on-CKB/blob/main/evidence/artifacts/hash-lock.js)
 - [Submission details](https://github.com/Fr3dy03/Build-on-CKB/blob/main/writeup/submission-details.md)
-- [Reflection notes](https://github.com/Fr3dy03/Build-on-CKB/blob/main/writeup/reflection-notes.md)
+- [Reflection](https://github.com/Fr3dy03/Build-on-CKB/blob/main/writeup/reflection.md)
 
 ## Reproduce The Run
 

@@ -16,6 +16,12 @@ https://github.com/Fr3dy03/Build-on-CKB
 https://github.com/Fr3dy03/Build-on-CKB/blob/main/evidence/README.md
 ```
 
+## Reflection
+
+```text
+https://github.com/Fr3dy03/Build-on-CKB/blob/main/writeup/reflection.md
+```
+
 ## Completed Steps
 
 - Set up and verified OffCKB locally.
@@ -95,6 +101,9 @@ https://github.com/Fr3dy03/Build-on-CKB
 
 Proof index:
 https://github.com/Fr3dy03/Build-on-CKB/blob/main/evidence/README.md
+
+Reflection:
+https://github.com/Fr3dy03/Build-on-CKB/blob/main/writeup/reflection.md
 
 I completed the tutorial by setting up OffCKB, building and deploying the custom hash-lock script, running the frontend dApp, depositing CKB into the generated hash-lock address, and unlocking/transferring CKB through the frontend.
 
