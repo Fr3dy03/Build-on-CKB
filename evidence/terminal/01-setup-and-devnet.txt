@@ -1,0 +1,15 @@
+PS> offckb --version
+0.4.10
+
+PS> pnpm -v
+11.9.0
+
+PS> node -v
+v24.13.0
+
+PS> git --version
+git version 2.53.0.windows.1
+
+PS> netstat -ano | findstr "28114 8114"
+0.0.0.0:28114        LISTENING    23824
+127.0.0.1:8114       LISTENING    20252

@@ -1,0 +1,27 @@
+Simple Lock Example
+HASH_LOCK Script Info
+code_hash: 0xcd262cb39d9e83f63e5415a56a23982fb6ae79b993e3cf371c12fad71dd23519
+Build A Lock
+Preimage:
+ 
+Hash:
+ 
+
+hints: Here for the convenience of testing, we use Preimage to generate Hash directly. Generate ckb blake2b_256 hash fromhere
+
+Hash Lock:
+CKB Address: ckt1qzkymvxscq5t5rtnmmy7uhn28sxf3lxle2y4gq4r9pwksr5kfh95vqgqqrxjvt9nnk0g8a372s26263rnqhmdtnehxf78nehrsf044ca6g63jpy94wcfy5etapxk5kh638w9um7e7xm7ftjfgwuhqmwpjjnm73qpzs4pru30
+Current lock script:
+{
+  "codeHash": "0xac4db0d0c028ba0d73dec9ee5e6a3c0c98fcdfca895402a3285d680e964dcb46",
+  "hashType": "type",
+  "args": "0x0000cd262cb39d9e83f63e5415a56a23982fb6ae79b993e3cf371c12fad71dd235190485abb092532be84d6a5afa89dc5e6fd9f1b7e4ae4943b9706dc194a7bf440114"
+}
+Total capacity: 450 CKB
+Transfer from Hash lock
+Receiver:
+ 
+Amount
+ 
+Tx fee: 0.001 CKB
+Transfer

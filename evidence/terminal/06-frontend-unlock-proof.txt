@@ -1,0 +1,10 @@
+Frontend preimage: Nervos proof run two
+Transfer amount: 123 CKB
+
+DApp tx hash:
+0xae34675c1dda3a684a12efaef473862419c347988546c27e7f843436c3220d23
+
+PS> offckb balance --network devnet <hash-lock-address>
+CKB: 326.99999
+
+Result: hash-lock balance decreased after frontend unlock.
