@@ -1,3 +1,0 @@
-Frontend unlock tx: 0xae34675c1dda3a684a12efaef473862419c347988546c27e7f843436c3220d23
-Amount: 123 CKB
-Preimage: Nervos proof run two

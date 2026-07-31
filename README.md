@@ -35,9 +35,9 @@ Repository: https://github.com/Fr3dy03/Build-on-CKB
 .
 |-- application/           # Runnable Simple Lock project
 |-- evidence/
-|   |-- terminal/          # Clean terminal proof screenshots and text
+|   |-- terminal/          # Clean terminal proof screenshots
 |   |-- dapp/              # dApp screenshots
-|   |-- transactions/      # Extracted tx/address/page evidence
+|   |-- transactions/      # Extracted lock address metadata
 |   `-- artifacts/         # Deployment/build artifacts
 `-- writeup/               # Submission details and reflection notes
 ```
@@ -63,7 +63,6 @@ Repository: https://github.com/Fr3dy03/Build-on-CKB
 ### Transaction and Artifact Proofs
 
 - [Lock address metadata](https://github.com/Fr3dy03/Build-on-CKB/blob/main/evidence/transactions/lock-address.json)
-- [Frontend unlock tx details](https://github.com/Fr3dy03/Build-on-CKB/blob/main/evidence/transactions/frontend-unlock-txhash.txt)
 - [Deployment artifact scripts.json](https://github.com/Fr3dy03/Build-on-CKB/blob/main/evidence/artifacts/scripts.json)
 - [System scripts.json](https://github.com/Fr3dy03/Build-on-CKB/blob/main/evidence/artifacts/system-scripts.json)
 - [Built hash-lock bytecode](https://github.com/Fr3dy03/Build-on-CKB/blob/main/evidence/artifacts/hash-lock.bc)

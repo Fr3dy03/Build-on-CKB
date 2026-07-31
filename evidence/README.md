@@ -4,14 +4,14 @@ This folder contains all proof files for the fresh Simple Lock run.
 
 ## Terminal Proofs
 
-| Step | Image | Text |
-|---|---|---|
-| Setup and OffCKB devnet | [01-setup-and-devnet.png](terminal/01-setup-and-devnet.png) | [txt](terminal/01-setup-and-devnet.txt) |
-| Build custom lock | [02-contract-build-success.png](terminal/02-contract-build-success.png) | [txt](terminal/02-contract-build-success.txt) |
-| Deploy custom lock | [03-lock-script-deployed.png](terminal/03-lock-script-deployed.png) | [txt](terminal/03-lock-script-deployed.txt) |
-| Run frontend | [04-frontend-running.png](terminal/04-frontend-running.png) | [txt](terminal/04-frontend-running.txt) |
-| Deposit CKB | [05-deposit-proof.png](terminal/05-deposit-proof.png) | [txt](terminal/05-deposit-proof.txt) |
-| Unlock through frontend | [06-frontend-unlock-proof.png](terminal/06-frontend-unlock-proof.png) | [txt](terminal/06-frontend-unlock-proof.txt) |
+| Step | Image |
+|---|---|
+| Setup and OffCKB devnet | [01-setup-and-devnet.png](terminal/01-setup-and-devnet.png) |
+| Build custom lock | [02-contract-build-success.png](terminal/02-contract-build-success.png) |
+| Deploy custom lock | [03-lock-script-deployed.png](terminal/03-lock-script-deployed.png) |
+| Run frontend | [04-frontend-running.png](terminal/04-frontend-running.png) |
+| Deposit CKB | [05-deposit-proof.png](terminal/05-deposit-proof.png) |
+| Unlock through frontend | [06-frontend-unlock-proof.png](terminal/06-frontend-unlock-proof.png) |
 
 ## dApp Proofs
 

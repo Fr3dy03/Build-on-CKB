@@ -1,7 +1,0 @@
-PS> offckb deposit --network devnet <hash-lock-address> 450
-
-tx hash:
-0x40d06798125fd1de08c9c0982cf4ebea2272271200048a83630d3ce79609e299
-
-PS> offckb balance --network devnet <hash-lock-address>
-CKB: 450
